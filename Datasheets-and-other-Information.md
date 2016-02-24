@@ -8,3 +8,8 @@
 ## Arduino Uno
 
 [Datasheet](https://www.arduino.cc/en/uploads/Main/Arduino_Uno_Rev3-schematic.pdf)
+
+## Arduino Libraries
+
+[Pin Change Interrupt](https://github.com/NicoHood/PinChangeInterrupt)
+Allows all pins to be used in interrupts.
